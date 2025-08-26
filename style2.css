@@ -1,0 +1,137 @@
+:root {
+  --cor-primaria: #FF6600;   /* Laranja vibrante */
+  --cor-secundaria: #0A1D3F; /* Azul escuro */
+  --cor-fundo: #121212;
+  --cor-texto: #fff;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-fundo));
+  color: var(--cor-texto);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Header com logo */
+header .logo {
+  max-width: 180px;
+  margin-bottom: 25px;
+}
+
+/* Card principal */
+.card {
+  background-color: #1b1b1b;
+  padding: 30px 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  border: 2px solid var(--cor-primaria);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Imagem de perfil */
+.profile-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid var(--cor-primaria);
+  margin-bottom: 15px;
+}
+
+/* Texto */
+h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: var(--cor-primaria);
+}
+
+.description {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.description.destaque {
+  margin-top: 20px;
+  font-weight: bold;
+  color: var(--cor-primaria);
+}
+
+/* Links sociais */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: white;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links a i {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* Cores específicas */
+.instagram { background: #e1306c; }
+.facebook { background: #1877f2; }
+.whatsapp { background: #009463; }
+.linkedin { background: #0077b5; }
+
+.social-links a:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Botão de chamada */
+.cta {
+  display: inline-block;
+  margin-top: 15px;
+  background: var(--cor-primaria);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Rodapé */
+footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #888;
+}
